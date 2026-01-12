@@ -1,3 +1,3 @@
-# Git專題範例
+# Git示範專案
 
-Hello, world
+新增加的內容
